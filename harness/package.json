@@ -13,7 +13,7 @@
   "dependencies": {
     "@heliuslabs/zolana": "^0.7.0-alpha",
     "@solana/kit": "^8.5.0",
-    "viem": "^2.21.0"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "tsx": "^4.19.0",
